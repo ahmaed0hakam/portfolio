@@ -171,9 +171,9 @@ body.mad { --card: var(--card-solid); }
 .project .logo { width: 116px; height: 116px; padding: 14px; border-radius: 24px; background: #fff; object-fit: contain; box-shadow: 0 8px 22px var(--shade); }
 .project p { color: var(--muted); font-size: 14.5px; }
 .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-.links a, .socials a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 22px; border: 1px solid var(--teal); background: rgba(63,166,158,.12); color: var(--accent); font-size: 13.5px; font-weight: 500; transition: background .2s, color .2s; }
+.links a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 22px; border: 1px solid var(--teal); background: rgba(63,166,158,.12); color: var(--accent); font-size: 13.5px; font-weight: 500; transition: background .2s, color .2s; }
 .links a::after { content: '↗'; margin-left: 6px; }
-.links a:hover, .socials a:hover { background: #1f7f7a; color: #fff; }
+.links a:hover { background: #1f7f7a; color: #fff; }
 .controls { display: flex; justify-content: center; align-items: center; gap: 14px; }
 .arrow { width: 46px; height: 46px; border-radius: 50%; background: var(--card-solid); border: 1px solid var(--line); display: grid; place-items: center; transition: background .2s, color .2s; }
 .arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -206,17 +206,16 @@ body.mad { --card: var(--card-solid); }
 .course h3 { font-size: 15.5px; font-weight: 600; line-height: 1.35; }
 .course span { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--faint); }
 
-/* contact */
-.contact { background: var(--hero); padding: 104px 0 32px; text-align: center; }
-.contact h2 { font-weight: 800; font-size: clamp(32px, 6vw, 72px); line-height: 1.08; letter-spacing: -.03em; }
-.contact h2 em { font: 300 .56em/1.7 var(--hand); display: block; color: var(--accent); margin-top: 10px; letter-spacing: 0; }
-.mail { display: inline-block; margin: 26px 0 28px; font-weight: 600; font-size: clamp(17px, 2.4vw, 24px); border-bottom: 2px solid var(--teal-deep); padding-bottom: 4px; overflow-wrap: anywhere; }
+/* footer */
+.footer { background: var(--bg); border-top: 1px solid var(--line); font-size: 13.5px; color: var(--faint); }
+.footer .wrap { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px 24px; padding: 14px 0; }
+.mail { justify-self: end; transition: color .2s; }
 .mail:hover { color: var(--accent); }
-.socials { display: flex; justify-content: center; gap: 10px; margin-top: 36px; flex-wrap: wrap; }
-.socials a { width: 50px; height: 50px; padding: 0; border-radius: 50%; justify-content: center; transition: background .2s, color .2s, transform .3s; }
-.socials a:hover { transform: translateY(-4px); }
-.socials svg { width: 22px; height: 22px; }
-.copy { margin-top: 48px; padding: 22px 56px 0; border-top: 1px solid var(--line); color: var(--faint); font-size: 13px; }
+@media (min-width: 761px) and (max-width: 1320px) { .footer .wrap { padding-inline: 56px; } }
+.socials { display: flex; gap: 2px; }
+.socials a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--muted); transition: background .2s, color .2s; }
+.socials a:hover { background: var(--line); color: var(--accent); }
+.socials svg { width: 20px; height: 20px; }
 .top { position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 40; width: 46px; height: 46px; border-radius: 50%; background: var(--grad); color: #fff; font-size: 18px; box-shadow: 0 6px 18px var(--shade); opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
 .top.show { opacity: 1; visibility: visible; }
 
@@ -266,7 +265,10 @@ body.mad { --card: var(--card-solid); }
   .project { grid-template-columns: 1fr; padding: 22px 20px; }
   .project .logo { width: 84px; height: 84px; padding: 10px; border-radius: 18px; }
   .courses > div { flex-basis: 100%; }
-  .contact { padding-top: 80px; }
+    .footer .wrap { grid-template-columns: 1fr; justify-items: center; gap: 0; padding: 8px 0 calc(12px + env(safe-area-inset-bottom)); }
+    .socials { order: -1; }
+    .mail { justify-self: center; padding: 6px; }
+    .footer p { order: 1; }
   .placard { left: 0; bottom: 14px; }
 }
 @media (max-width: 760px) and (orientation: portrait) {
