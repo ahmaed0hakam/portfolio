@@ -1,0 +1,11 @@
+<section class="painted" [id]="anchor()" [style.--art]="artUrl()">
+  <h2 class="title" appReveal>{{ heading() }}</h2>
+  <p class="lead" appReveal>{{ lead() }}</p>
+  @if (wide()) {
+    <ng-container [ngTemplateOutlet]="content" />
+  } @else {
+    <div class="wrap"><ng-container [ngTemplateOutlet]="content" /></div>
+  }
+  <p class="placard"><i>{{ painting() }}</i> · {{ credit() }}</p>
+</section>
+<ng-template #content><ng-content /></ng-template>

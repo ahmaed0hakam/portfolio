@@ -1,0 +1,19 @@
+<app-section
+  anchor="volunteer"
+  heading="Volunteer experience"
+  lead="Giving some of it back."
+  art="assets/images/sower-with-setting-sun-1888.jpg"
+  painting="Sower with Setting Sun"
+  credit="Vincent van Gogh, 1888"
+>
+  <div class="duo">
+    @for (item of volunteering; track item.organization) {
+      <div appReveal [style.--d]="$index * 0.1 + 's'"><article class="vol card">
+        <h3>{{ item.position }}</h3>
+        <p class="org">{{ item.organization }}</p>
+        <p class="meta"><span>{{ item.location }}</span><span>{{ item.when }}</span></p>
+        <p>{{ item.text }}</p>
+      </article></div>
+    }
+  </div>
+</app-section>

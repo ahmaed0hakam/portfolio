@@ -1,0 +1,21 @@
+/* projects */
+.gallery { position: relative; display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px max(8vw, (100% - 760px) / 2) 22px; scrollbar-width: none; overscroll-behavior-x: contain; }
+.gallery::-webkit-scrollbar { display: none; }
+.project { flex: 0 0 min(760px, 84vw); scroll-snap-align: center; padding: 28px 30px; display: grid; grid-template-columns: 120px 1fr; gap: 14px 28px; align-content: start; align-items: center; }
+.project header { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; gap: 2px 14px; flex-wrap: wrap; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.project h3 { font-size: 21px; line-height: 1.35; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.project small { font: 300 13px/1.9 var(--hand); color: var(--accent); }
+.project .logo { width: 116px; height: 116px; padding: 14px; border-radius: 24px; background: #fff; object-fit: contain; box-shadow: 0 8px 22px var(--shade); }
+.project p { color: var(--muted); font-size: 14.5px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.links a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 22px; border: 1px solid var(--teal); background: rgba(63,166,158,.12); color: var(--accent); font-size: 13.5px; font-weight: 500; transition: background .2s, color .2s; }
+.links a::after { content: '↗'; margin-left: 6px; }
+.links a:hover { background: #1f7f7a; color: #fff; }
+.controls { display: flex; justify-content: center; align-items: center; gap: 14px; }
+.arrow { width: 46px; height: 46px; border-radius: 50%; background: var(--card-solid); border: 1px solid var(--line); display: grid; place-items: center; transition: background .2s, color .2s; }
+.arrow svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.arrow:hover { background: #1f7f7a; color: #fff; }
+.dots { display: flex; }
+.dots button { padding: 14px 4px; }
+.dots button::before { content: ''; display: block; width: 9px; height: 9px; border-radius: 9px; background: var(--faint); transition: width .3s, background .3s; }
+.dots button.on::before { width: 26px; background: var(--teal-deep); }

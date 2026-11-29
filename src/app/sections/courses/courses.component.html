@@ -1,0 +1,17 @@
+<app-section
+  anchor="courses"
+  heading="Courses &amp; certifications"
+  lead="Still a student of the craft."
+  art="assets/images/still-life-vase-with-fifteen-sunflowers-1888.jpg"
+  painting="Vase with Fifteen Sunflowers"
+  credit="Vincent van Gogh, 1888"
+>
+  <div class="courses">
+    @for (course of courses; track course.name) {
+      <div appReveal [style.--d]="$index * 0.06 + 's'"><article class="course card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>
+        <div><h3>{{ course.name }}</h3><span>{{ course.provider }}</span></div>
+      </article></div>
+    }
+  </div>
+</app-section>

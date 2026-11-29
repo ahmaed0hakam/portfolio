@@ -1,0 +1,13 @@
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <p>© {{ year }} Ahmad Alhafi</p>
+    <div class="socials">
+      @for (social of socials; track social.name) {
+        <a [href]="social.url" target="_blank" rel="noopener" [attr.aria-label]="social.name" [title]="social.name">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" [attr.d]="social.icon"/></svg>
+        </a>
+      }
+    </div>
+    <a class="mail" href="mailto:ahmaed.hakam&#64;gmail.com">ahmaed.hakam&#64;gmail.com</a>
+  </div>
+</footer>

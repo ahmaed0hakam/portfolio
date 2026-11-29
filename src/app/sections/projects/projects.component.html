@@ -1,0 +1,37 @@
+<app-section
+  anchor="projects"
+  heading="Projects"
+  lead="A small gallery. Swipe through it."
+  art="assets/images/wheatfield-with-crows-1890.jpg"
+  painting="Wheatfield with Crows"
+  credit="Vincent van Gogh, 1890"
+  [wide]="true"
+>
+  <div class="gallery-wrap" appReveal>
+    <div class="gallery" #galleryEl (scroll)="onGalleryScroll()">
+      @for (project of projects; track project.name) {
+        <article class="project card">
+          <header><h3>{{ project.name }}</h3>@if (project.award) {<small>{{ project.award }}</small>}</header>
+          <img class="logo" [src]="img + 'projects-logos/' + project.logo" alt="" loading="lazy">
+          <div>
+            <p>{{ project.text }}</p>
+            <div class="links">
+              @for (link of project.links; track link.url) {
+                <a [href]="link.url" target="_blank" rel="noopener">{{ link.label }}</a>
+              }
+            </div>
+          </div>
+        </article>
+      }
+    </div>
+    <div class="controls">
+      <button class="arrow" type="button" (click)="go(slide() - 1)" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="dots">
+        @for (project of projects; track project.name) {
+          <button type="button" [class.on]="slide() === $index" [attr.aria-label]="'Show project ' + ($index + 1)" (click)="go($index)"></button>
+        }
+      </div>
+      <button class="arrow" type="button" (click)="go(slide() + 1)" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</app-section>

@@ -1,6 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { AppComponent } from './app.component';
-import { period } from './period';
+import { period } from './data/period';
+import { PROJECTS } from './data/portfolio.data';
 
 describe('AppComponent', () => {
   beforeEach(() => TestBed.configureTestingModule({ imports: [AppComponent] }).compileComponents());
@@ -10,7 +11,7 @@ describe('AppComponent', () => {
     fixture.detectChanges();
     const el = fixture.nativeElement as HTMLElement;
     expect(el.querySelector('h1')?.textContent).toContain('Ahmad');
-    expect(el.querySelectorAll('.project').length).toBe(fixture.componentInstance.projects.length);
+    expect(el.querySelectorAll('.project').length).toBe(PROJECTS.length);
   });
 
   it('toggles the art mode', () => {
