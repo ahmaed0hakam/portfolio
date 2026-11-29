@@ -8,7 +8,7 @@ export const IMG = 'assets/images/';
 export const SECTIONS = ['About', 'Experience', 'Skills', 'Projects', 'Achievements', 'Volunteer', 'Courses'];
 
 export const ROLES = {
-  calm: ['Senior JavaScript Developer', 'Project Lead', 'Web Architect', 'Hackathon Winner'],
+  calm: ['Senior JavaScript Developer', 'Project Lead', 'Web Architect'],
   mad: ['Pixel Painter', 'Signal Whisperer', 'Zoneless Believer', 'Frontend Artist'],
 };
 
