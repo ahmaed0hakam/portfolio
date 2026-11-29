@@ -8,20 +8,21 @@ export const IMG = 'assets/images/';
 export const SECTIONS = ['About', 'Experience', 'Skills', 'Projects', 'Achievements', 'Volunteer', 'Courses'];
 
 export const ROLES = {
-  calm: ['Frontend Engineer', 'Angular Developer', 'React Developer', 'Hackathon Winner'],
+  calm: ['Senior JavaScript Developer', 'Project Lead', 'Web Architect', 'Hackathon Winner'],
   mad: ['Pixel Painter', 'Signal Whisperer', 'Zoneless Believer', 'Frontend Artist'],
 };
 
 // Dates are ISO months (YYYY-MM); leave `end` out for current positions.
 export const JOBS: Job[] = [
   {
-    position: 'Senior Frontend Developer', company: 'MEDGULF Saudi Arabia (via Shamsieh)', start: '2026-03',
+    position: 'Senior Frontend Developer & Project Lead', company: 'MEDGULF Saudi Arabia (via Shamsieh)', start: '2026-03',
     points: [
-      `Build and architect core modules for MEDGULF's main health insurance web application using Angular 21 and PrimeNG, focusing on clean, scalable and highly performant frontend code.`,
-      `Collaborate closely with product teams, engineers and PMO to build major platform features, turning complex insurance workflows into smooth digital experiences.`,
-      `Contribute deep frontend expertise to solution designs, working alongside the team and stakeholders to deliver high-priority digital initiatives.`,
+      `Leading the frontend architecture and development of MEDGULF Saudi Arabia's core health application.`,
+      `Architected and built core health system modules in JavaScript and TypeScript, establishing a modular, scalable frontend foundation and high-performance user interfaces.`,
+      `Lead day-to-day technical execution and project delivery, partnering with cross-functional teams within the PMO to digitalize complex insurance workflows and streamline the user experience.`,
+      `Set architectural patterns, code quality standards and review practices across the frontend codebase to ensure long-term maintainability and reliable releases.`,
     ],
-    stack: ['Angular 21', 'PrimeNG'],
+    stack: ['Angular 21', 'TypeScript', 'PrimeNG', 'Solution Architecture'],
   },
   {
     position: 'Full-Stack Developer / Consultant', company: 'Tamrah Applications', start: '2025-12', end: '2026-06', note: 'consultant from March 2026',
