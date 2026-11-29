@@ -58,7 +58,6 @@
   .foot { position: relative; z-index: 3; isolation: isolate; display: flex; flex-direction: column; }
   .foot::before { content: ''; position: absolute; z-index: -2; inset: -90px calc(var(--pad) * -1) -60px; background: linear-gradient(transparent, var(--scrim) 120px); }
   .wise { order: -1; margin: 0 0 8px; line-height: 2; max-width: none; }
-  .hint { margin-top: 0; }
   .role { font-size: clamp(14px, 4.7vw, 24px); margin-bottom: 14px; }
   .role small { display: inline; font-size: 1em; font-weight: 500; }
   .role small::after { content: ' '; }
@@ -79,7 +78,7 @@
   .text { width: 72%; }
   .me { width: min(66vw, 54svh); }
 }
-@media (max-height: 560px) and (min-width: 761px) { .text { width: 60%; } .hint { display: none; } }
+@media (max-height: 560px) and (min-width: 761px) { .text { width: 60%; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

@@ -18,10 +18,7 @@ export class HeroComponent implements AfterViewInit, OnDestroy {
   readonly coolLoaded = signal(false);
   readonly flare = signal(false);
   readonly typed = signal(ROLES.calm[0]);
-  readonly hint = computed(() => {
-    const verb = this.touch ? 'tap' : 'click';
-    return this.mad() ? `there it is. ${verb} again to calm down` : `psst, ${verb} the glowing word`;
-  });
+  readonly tip = computed(() => (this.mad() ? 'Calm me down' : 'Click me! hehe'));
 
   private readonly timers = new Set<ReturnType<typeof setTimeout>>();
   private typing?: ReturnType<typeof setTimeout>;

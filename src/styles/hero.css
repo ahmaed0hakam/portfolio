@@ -23,6 +23,19 @@ body.mad .intro { --scrim: rgba(4,6,14,.9); --ink: #fff; --muted: rgba(255,255,2
 /* the disc in the drawing is centred on (119, 146) of 240, so anchor that point to the word */
 .fire { position: absolute; z-index: -1; left: 50%; top: 50%; width: 15em; height: 15em; transform: translate(-49.58%, -59.9%); overflow: visible; pointer-events: none; }
 .fire .halo { opacity: .78; fill: var(--halo); transition: fill .5s; }
+/* heartbeat that invites a click; it rests while the word is lit */
+.art .word { display: inline-block; }
+.fire .disc, .fire .ping { transform-origin: 119px 146px; }
+.fire .disc, .art .word { animation: beat 1.8s ease-in-out infinite; }
+.fire .ping { fill: none; stroke: #2f9c93; stroke-width: 3; opacity: 0; animation: ping 1.8s ease-out infinite; }
+.art:hover .ping, .art:hover .disc, .art:hover .word, .art:focus-visible .ping, body.mad .ping, body.mad .disc, body.mad .word { animation: none; }
+@keyframes beat { 0%, 60%, 100% { transform: scale(1); } 25% { transform: scale(1.16); } }
+@keyframes ping { 0%, 15% { transform: scale(1); opacity: 0; } 25% { opacity: 1; } 85%, 100% { transform: scale(2.2); opacity: 0; } }
+.tip { position: absolute; z-index: 5; top: calc(100% + 12px); left: 50%; padding: 6px 12px; border-radius: 10px; background: var(--ink); color: var(--bg); font: 500 12.5px/1.4 'Poppins', sans-serif; white-space: nowrap; text-shadow: none; box-shadow: 0 6px 20px var(--shade); opacity: 0; visibility: hidden; transform: translate(-50%, -4px); transition: opacity .2s, transform .2s, visibility .2s; pointer-events: none; }
+.tip::before { content: ''; position: absolute; left: 50%; bottom: 100%; margin-left: -6px; border: 6px solid transparent; border-bottom-color: var(--ink); }
+.art:focus-visible .tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+@media (hover: hover) { .art:hover .tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); } }
+body.mad .tip { --bg: #0a0a0a; }
 .fire .disc { fill: #19020f; }
 .fire .rim { fill: transparent; transition: fill .3s; }
 .fire .f1 { stop-color: #419794; transition: stop-color .4s; }
@@ -34,7 +47,6 @@ body.mad .intro { --scrim: rgba(4,6,14,.9); --ink: #fff; --muted: rgba(255,255,2
 body.mad .fire .f1, body.mad .fire .rim { stop-color: #e8a41e; fill: #e8a41e; }
 body.mad .role, body.mad .wise { text-shadow: 0 1px 3px rgba(0,0,0,.75), 0 0 10px rgba(0,0,0,.5); }
 body.mad .fire .halo { fill: rgba(232,164,30,.5); }
-.hint { display: block; font: 400 12.5px/1.6 'Poppins', sans-serif; color: var(--faint); margin-top: 6px; }
 .facts { display: flex; gap: 14px 44px; margin-top: 32px; flex-wrap: wrap; }
 .facts div { border-left: 2px solid currentColor; padding-left: 12px; font-size: 13.5px; font-weight: 500; }
 .facts b { display: block; font-weight: 700; }
