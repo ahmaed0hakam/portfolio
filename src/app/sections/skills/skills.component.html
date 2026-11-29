@@ -6,9 +6,16 @@
   painting="Sower with Setting Sun"
   credit="Vincent van Gogh, 1888"
 >
-  <div class="skill-cols card" appReveal>
+  <div class="skill-groups">
     @for (group of skillGroups; track group.name) {
-      <div><h3>{{ group.name }}</h3><p>{{ group.text }}</p></div>
+      <div appReveal [style.--d]="$index % 2 * 0.08 + 's'"><article class="skill-group card">
+        <h3>{{ group.name }}</h3>
+        <p>{{ group.text }}</p>
+        <ul>
+          @for (skill of group.core; track skill) { <li class="core">{{ skill }}</li> }
+          @for (skill of group.more; track skill) { <li>{{ skill }}</li> }
+        </ul>
+      </article></div>
     }
   </div>
   <div class="icons card" appReveal>
