@@ -284,7 +284,7 @@ body.mad { --card: var(--card-solid); }
   .foot::before { content: ''; position: absolute; z-index: -2; inset: -90px calc(var(--pad) * -1) -60px; background: linear-gradient(transparent, var(--scrim) 120px); }
   .wise { order: -1; margin: 0 0 8px; line-height: 2; max-width: none; }
   .hint { margin-top: 0; }
-  .role { font-size: clamp(19px, 5.6vw, 24px); margin-bottom: 14px; }
+  .role { font-size: clamp(14px, 4.7vw, 24px); margin-bottom: 14px; }
   .role small { display: inline; font-size: 1em; font-weight: 500; }
   .role small::after { content: ' '; }
   .role .line { display: inline; }
