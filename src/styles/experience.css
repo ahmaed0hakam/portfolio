@@ -1,0 +1,14 @@
+/* timeline */
+.timeline { position: relative; padding-left: 44px; display: grid; gap: 22px; }
+.timeline::before { content: ''; position: absolute; left: 11px; top: 36px; bottom: 10px; width: 2px; background: linear-gradient(var(--teal-deep), transparent); }
+.slot { position: relative; }
+.slot::before { content: ''; position: absolute; left: -40px; top: 30px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--teal-deep); box-shadow: 0 0 12px 2px var(--teal-deep); }
+.job { padding: 26px 28px; }
+.job header { display: flex; justify-content: space-between; align-items: start; gap: 8px 16px; flex-wrap: wrap; }
+.job h3 { font-size: 19px; font-weight: 700; line-height: 1.35; }
+.job .org { padding: 4px 15px; border-radius: 20px; border: 1px solid var(--teal); background: rgba(63,166,158,.14); color: var(--accent); font-weight: 600; font-size: 13px; }
+.job time { display: block; color: var(--faint); font-size: 13px; margin: 6px 0 12px; }
+.job ul { padding-left: 18px; color: var(--muted); font-size: 14.5px; display: grid; gap: 6px; }
+.job li::marker { color: var(--teal); }
+.stack { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.stack span { font-size: 12px; font-weight: 500; padding: 3px 11px; border-radius: 20px; background: var(--line); color: var(--muted); }

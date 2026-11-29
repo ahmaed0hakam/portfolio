@@ -1,0 +1,19 @@
+<app-section
+  anchor="skills"
+  heading="Skills &amp; abilities"
+  lead="The brushes I paint with."
+  art="assets/images/sower-with-setting-sun-1888.jpg"
+  painting="Sower with Setting Sun"
+  credit="Vincent van Gogh, 1888"
+>
+  <div class="skill-cols card" appReveal>
+    @for (group of skillGroups; track group.name) {
+      <div><h3>{{ group.name }}</h3><p>{{ group.text }}</p></div>
+    }
+  </div>
+  <div class="icons card" appReveal>
+    @for (skill of skills; track skill.name) {
+      <figure><span><img [src]="skill.icon" alt="" loading="lazy"></span><figcaption>{{ skill.name }}</figcaption></figure>
+    }
+  </div>
+</app-section>

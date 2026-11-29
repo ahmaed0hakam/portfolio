@@ -1,0 +1,21 @@
+<app-section
+  anchor="achievements"
+  heading="Achievements"
+  lead="Three hackathons, two first places."
+  art="assets/images/almond_blossom.jpg"
+  painting="Almond Blossom"
+  credit="Vincent van Gogh, 1890"
+>
+  <div class="awards">
+    @for (award of awards; track award.name) {
+      <div appReveal [style.--d]="$index * 0.1 + 's'"><article class="award">
+        <img [src]="img + 'achievements/' + award.icon" [alt]="award.issuer + ' logo'" loading="lazy">
+        <span class="rank">{{ award.rank }}</span>
+        <h3>{{ award.name }}</h3>
+        <p class="by">{{ award.issuer }}</p>
+        <time>{{ award.date }}</time>
+        <p>{{ award.text }}</p>
+      </article></div>
+    }
+  </div>
+</app-section>

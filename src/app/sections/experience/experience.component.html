@@ -1,0 +1,21 @@
+<app-section
+  anchor="experience"
+  heading="Professional experience"
+  lead="Complex workflows, made smooth."
+  art="assets/images/still-life-vase-with-fifteen-sunflowers-1888.jpg"
+  painting="Vase with Fifteen Sunflowers"
+  credit="Vincent van Gogh, 1888"
+>
+  <div class="timeline">
+    @for (job of jobs; track job.company) {
+      <div class="slot" appReveal><article class="job card">
+        <header><h3>{{ job.position }}</h3><span class="org">{{ job.company }}</span></header>
+        <time>{{ job.when }}</time>
+        <ul>
+          @for (point of job.points; track point) { <li>{{ point }}</li> }
+        </ul>
+        <div class="stack">@for (tag of job.stack; track tag) {<span>{{ tag }}</span>}</div>
+      </article></div>
+    }
+  </div>
+</app-section>
