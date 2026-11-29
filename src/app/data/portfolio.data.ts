@@ -55,10 +55,32 @@ export const JOBS: Job[] = [
   },
 ];
 
-export const SKILL_GROUPS = [
-  { name: 'Frontend', text: 'Angular (Signals, Zoneless, RxJS), AngularJS, React.js (Zustand, Hooks), Ionic, Capacitor, PrimeNG, Material UI, Sass' },
-  { name: 'Backend', text: 'Firebase (FCM, Remote Config, Auth)' },
-  { name: 'Soft skills', text: 'Peer mentoring, UI/UX problem-solving, collaborative team leadership' },
+/** `core` skills are highlighted; `more` fills in the rest. */
+export const SKILL_GROUPS: { name: string; text: string; core: string[]; more: string[] }[] = [
+  {
+    name: 'Frontend engineering',
+    text: 'Fast, accessible interfaces with reactive state and components built to be reused.',
+    core: ['Angular', 'React.js', 'TypeScript'],
+    more: ['JavaScript', 'Signals', 'Zoneless', 'RxJS', 'Zustand', 'PrimeNG', 'Material UI', 'Sass', 'BEM'],
+  },
+  {
+    name: 'Architecture',
+    text: 'Modular foundations, clear patterns and quality standards that keep large codebases maintainable.',
+    core: ['Solution architecture', 'System architecture'],
+    more: ['Component libraries', 'Code quality standards', 'Code review', 'API integration'],
+  },
+  {
+    name: 'Mobile & backend',
+    text: 'Cross-platform apps with native features, and the real-time services behind them.',
+    core: ['Ionic', 'Capacitor', 'Firebase'],
+    more: ['Cloud Firestore', 'Push notifications', 'Remote Config', 'Auth', 'Spring Boot', 'REST APIs'],
+  },
+  {
+    name: 'Leading & collaborating',
+    text: 'Turning complex requirements into shipped work, and helping teammates grow along the way.',
+    core: ['Project delivery', 'Cross-functional leadership'],
+    more: ['Peer mentoring', 'Software consulting', 'UI/UX problem-solving'],
+  },
 ];
 
 export const SKILLS: { name: string; icon: string }[] = [
